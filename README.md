@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b/kikilui7676-cmyk/u-pucuys-vibe-check-d15fe71b/rank.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-vibe-check-d15fe71b)
 [![reward](https://make.fun/badge/u-pucuys-vibe-check-d15fe71b/kikilui7676-cmyk/u-pucuys-vibe-check-d15fe71b/reward.svg)](https://make.fun/bounty/u-pucuys-vibe-check-d15fe71b?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-vibe-check-d15fe71b)
 
-Entrants write one line, 1 to 199 characters, naming the vibe their own codebase gives off: one sentence, funny and specific, no padding.
+One line naming the vibe this codebase gives off: a limousine hired to drive a single sentence across the street to entry.txt.
 
 ## Run it
 
